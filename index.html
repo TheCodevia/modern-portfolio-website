@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>TheCodevia | Creative Developer</title>
+  
+  <link rel="stylesheet" href="style.css" />
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"/>
+</head>
+<body>
+  <div class="cursor"></div>
+  <div class="cursor-dot"></div>
+  <div class="bg-grid"></div>
+  <div class="gradient-orb orb-1"></div>
+  <div class="gradient-orb orb-2"></div>
+
+  <header id="header">
+    <nav class="navbar">
+      <div class="logo">
+        <i class="fa-brands fa-youtube"></i> TheCodevia
+      </div>
+
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#stats">Stats</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="menu-toggle" id="menuToggle">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </nav>
+  </header>
+
+  
+  <section class="hero" id="home">
+    <div class="hero-text">
+      <h1>
+        Build. Learn. Create.<br>
+        <span class="gradient-text"><span id="typing"></span><span class="typing-cursor"></span></span>
+      </h1>
+
+      <p>
+        I'm <b>TheCodevia</b>, a frontend developer & educational YouTuber.
+        I build modern, responsive websites using HTML, CSS, and JavaScript
+        while teaching beginners through real-world projects.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn primary">Explore Projects</a>
+        <a href="#contact" class="btn ghost">Subscribe</a>
+      </div>
+
+      <div class="socials">
+        <i class="fab fa-youtube"></i>
+        <i class="fab fa-instagram"></i>
+        <i class="fab fa-twitter"></i>
+        <i class="fab fa-github"></i>
+      </div>
+    </div>
+
+    <div class="hero-img">
+      <div class="image-wrapper">
+        <div class="image-border"></div>
+        <div class="image-glow"></div>
+        <img src="image/portofolio.png" alt="Profile Photo">
+        <div class="floating-badge badge-1">
+          <div class="badge-icon"></div>
+          Available for work
+        </div>
+        <div class="floating-badge badge-2">
+          <i class="fas fa-code" style="color: var(--accent);"></i>
+          Frontend Dev
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about reveal" id="about">
+    <h2>About Me</h2>
+    <p>
+      I focus on creating clean, modern, and easy-to-understand websites.
+      This portfolio is designed as a learning reference for my YouTube
+      tutorials, helping beginners understand real frontend workflows.
+    </p>
+  </section>
+
+ 
+  <section class="projects reveal" id="projects">
+    <h2>Featured Projects</h2>
+
+    <div class="project-grid">
+      <div class="project-card">
+        <h3>Coffee Shop Website</h3>
+        <p>Responsive UI with modern layout and smooth animations for better user experience.</p>
+      </div>
+      <div class="project-card">
+        <h3>Portfolio Website</h3>
+        <p>Personal brand website with dynamic effects and creative design elements.</p>
+      </div>
+      <div class="project-card">
+        <h3>Landing Page</h3>
+        <p>High-conversion landing page with smooth UX and eye-catching visuals.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="stats reveal" id="stats">
+    <div class="stat">
+      <h3 class="counter" data-target="500">0</h3>
+      <p>Subscribers</p>
+    </div>
+    <div class="stat">
+      <h3 class="counter" data-target="45">0</h3>
+      <p>Projects</p>
+    </div>
+    <div class="stat">
+      <h3 class="counter" data-target="10000">0</h3>
+      <p>Total Views</p>
+    </div>
+  </section>
+
+
+  <section class="contact reveal" id="contact">
+    <h2>Let's Grow Together</h2>
+    <p>
+      Want to learn frontend development the right way?
+      Subscribe and follow my journey.
+    </p>
+  </section>
+
+  <footer>
+    <p>© 2026 TheCodevia • Built for Education & Creativity</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
